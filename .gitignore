@@ -1,0 +1,13 @@
+panel/node_modules/
+panel/.next/
+backend/venv/
+backend/.env
+panel/.env.local
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.mcp.json
+.claude/
+.agents/
+skills-lock.json
